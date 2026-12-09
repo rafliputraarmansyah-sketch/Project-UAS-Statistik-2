@@ -1,0 +1,28 @@
+======================================================================
+SPESIFIKASI LINGKUNGAN PENGUJIAN (BAHAN BAB 3 LAPORAN)
+Proyek UAS Statistik (PIF251314) - Topik 08 - Kelompok 2
+======================================================================
+Tanggal & Waktu Eksekusi : 2026-12-09 11:26:21
+Sistem Operasi           : Windows 11 (10.0.26300)
+Arsitektur OS            : AMD64
+Model Prosesor (CPU)     : 12th Gen Intel(R) Core(TM) i7-12650H
+Jumlah Core CPU          : 10 fisik / 16 logical
+Frekuensi CPU            : 2300 MHz (maks) / 2300 MHz (saat ini)
+Total Memori (RAM)       : 23.71 GB (24,279 MB)
+Versi Python             : 3.14.0 (CPython)
+Compiler Python          : MSC v.1944 64 bit (AMD64)
+Versi Pustaka psutil     : 7.2.2
+
+======================================================================
+KONFIGURASI EKSPERIMEN BENCHMARKING (VERSI 2)
+======================================================================
+Ukuran Peta Grid         : 100x100 (10,000 sel)
+Kepadatan Rintangan      : 0.25 (25%)
+Titik Start -> Goal      : (0, 0) -> (99, 99) (pergerakan 4 arah)
+Jumlah Sampel Utama      : 30 peta (paired testing = 60 baris CSV)
+Fase Warm-up             : 5 iterasi awal (tidak dicatat ke CSV)
+Seed Deterministik       : BASE_SEED = 42 (map_seed = 42 + iterasi)
+Urutan Eksekusi          : Selang-seling (ganjil: Dijkstra->A*, genap: A*->Dijkstra)
+Kontrol Noise            : gc.collect() + gc.disable()/gc.enable() per algoritma
+Timer Presisi            : time.perf_counter() dalam milidetik (ms)
+Pengukuran Memori        : tracemalloc (KB) pada pass terpisah dari pengukuran waktu
