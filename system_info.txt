@@ -2,7 +2,7 @@
 SPESIFIKASI LINGKUNGAN PENGUJIAN (BAHAN BAB 3 LAPORAN)
 Proyek UAS Statistik (PIF251314) - Topik 08 - Kelompok 2
 ======================================================================
-Tanggal & Waktu Eksekusi : 2026-12-09 11:26:21
+Tanggal & Waktu Eksekusi : 2026-12-09 13:44:59
 Sistem Operasi           : Windows 11 (10.0.26300)
 Arsitektur OS            : AMD64
 Model Prosesor (CPU)     : 12th Gen Intel(R) Core(TM) i7-12650H
