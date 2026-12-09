@@ -24,7 +24,7 @@ Repositori ini berisi implementasi **Versi 2** dari sistem *benchmarking* untuk 
 | No. | Nama | NIM | Peran | Ruang Lingkup Utama |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | **Rafli Putra Armansyah** | 12550111114 | **System & Benchmarking Engineer** | Desain eksperimen, implementasi Dijkstra & A\*, kontrol *noise*, *sanity check*, pembangkitan dataset mentah CSV, pencatatan spesifikasi perangkat (`system_info.txt`), dan dokumentasi repositori. |
-| 2 | Fitri Khairani Sitorus | *(isi NIM)* | Data Management & Descriptive Analyst | Pembersihan data, statistik deskriptif (mean, median, SD, IQR, outlier), dan visualisasi distribusi data. |
+| 2 | Fitri Khairani Sitorus | 12550120344 | Data Management & Descriptive Analyst | Pembersihan data, statistik deskriptif (mean, median, SD, IQR, outlier), dan visualisasi distribusi data. |
 | 3 | Ahmad Farhan Rantisi | 12550111050 | Inferential Statistical Analyst | Pemeriksaan asumsi, pengujian hipotesis (*One-tailed Paired t-test* / *Wilcoxon*), *Confidence Interval*, *effect size*, dan interpretasi statistik. |
 
 ### Fokus Luaran Anggota 1 (Repositori Ini)
